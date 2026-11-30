@@ -581,6 +581,20 @@ margin: 0 auto;
    
 }
 
+.video-baile {
+    display: block;
+    cursor: pointer;
+}
+
+.video-baile img {
+    transition: transform 200ms ease;
+}
+
+.video-baile img:hover {
+    transform: scale(1.05);
+    border: 3px solid #255034;
+}
+
 .final-fila img {
     display: block;
     box-sizing: border-box;
