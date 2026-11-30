@@ -770,7 +770,7 @@ a {
 
 .video-conocen img:hover {
     transform: scale(1.05);
-    border:3px solid #255034;
+    border-color: #255034;
 }
 
 .video-viaje {
