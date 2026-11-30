@@ -161,7 +161,7 @@ justify-content: space-between;
 
 
 .frase {
-   min-height: 900px;
+   min-height: 500px;
    display: flex;
     justify-content: center;
     align-items: center;
